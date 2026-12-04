@@ -1,156 +1,43 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muhammad Danish - All System</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1a"><meta name="description" content="JAM DANISH MD - WhatsApp pairing, AI assistant and bot commands hub">
+<title>JAM DANISH MD | AI & WhatsApp Hub</title>
 <style>
-body{margin:0;font-family:Arial;background:#020617;color:white;text-align:center}
-.box{padding:20px 15px;padding-bottom:80px}
-img{width:300px;max-width:90%;border-radius:20px;border:4px solid #facc15}
-h1{font-size:34px;color:#facc15;margin:5px}
-p{color:#cbd5e1}
-.btn{display:block;background:#22c55e;color:white;text-decoration:none;padding:15px;margin:15px auto;max-width:320px;border-radius:12px;font-weight:bold}
-.btnGroup{background:#25D366;border:2px solid white}
-.serviceBox{background:#111827;border:2px solid #2563eb;border-radius:20px;max-width:360px;margin:20px auto;padding:20px;text-align:left}
-.srv{background:white;color:black;border-radius:15px;padding:14px;margin-top:14px}
-.srvTitle{font-size:16px;font-weight:bold;margin:0}
-.srvPrice{font-size:19px;font-weight:bold;color:#16a34a;margin:5px 0}
-.orderBtn{display:block;background:#22c55e;color:white;text-decoration:none;text-align:center;padding:11px;border-radius:10px;font-weight:bold;margin-top:8px}
-.proofBtn{display:block;background:#facc15;color:black;text-decoration:none;text-align:center;padding:11px;border-radius:10px;font-weight:bold;margin-top:8px}
-.promoBox{background:linear-gradient(135deg,#3b0764,#7e22ce);border:2px solid #facc15;border-radius:20px;max-width:360px;margin:20px auto;padding:20px;text-align:left}
-.pkg{background:white;color:black;border-radius:15px;padding:15px;margin-top:15px}
-.payBox{background:#0f172a;border:2px dashed #facc15;border-radius:15px;padding:15px;margin-top:20px;text-align:left;font-size:14px;line-height:1.9}
-#annBar{background:#facc15;color:black;padding:12px;font-weight:bold;font-size:14px;position:sticky;top:0;z-index:100;display:none}
-#annPopup{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.85);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
-#annCard{background:white;color:black;border-radius:20px;padding:25px;max-width:350px;text-align:center}
-.cmdBox{background:#0f172a;border:2px solid #22c55e;border-radius:20px;max-width:360px;margin:20px auto;padding:20px;text-align:left}
-.cmdInput{width:100%;padding:12px;border-radius:10px;border:none;font-size:15px;box-sizing:border-box}
-.cmdBtn{background:#22c55e;color:white;border:none;padding:12px;width:100%;border-radius:10px;font-weight:bold;margin-top:10px;font-size:15px}
-.cmdOut{background:#020617;padding:12px;border-radius:10px;margin-top:12px;font-size:14px;line-height:1.6;min-height:40px;color:#bbf7d0}
-#aiBtn{position:fixed;bottom:20px;right:20px;width:65px;height:65px;background:#22c55e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;cursor:pointer;border:3px solid white;z-index:999}
-#aiBox{position:fixed;bottom:95px;right:15px;left:15px;max-width:380px;margin:auto;background:white;color:black;border-radius:20px;overflow:hidden;z-index:999;display:none;text-align:left}
-#aiHead{background:#0f172a;color:white;padding:15px;display:flex;align-items:center;gap:10px}
-#aiClose{margin-left:auto;background:white;border:none;width:30px;height:30px;border-radius:50%;font-weight:bold}
-#aiChat{height:220px;overflow-y:auto;padding:12px;background:#f1f5f9;display:flex;flex-direction:column;gap:8px}
-.msg{max-width:88%;padding:10px;border-radius:15px;font-size:14px}
-.botMsg{background:white;align-self:flex-start}
-.userMsg{background:#22c55e;color:white;align-self:flex-end}
-#aiInputArea{display:flex;padding:10px;gap:6px;background:white}
-#aiInput{flex:1;padding:11px;border:1px solid #cbd5e1;border-radius:20px}
-#micBtn{background:#ef4444;color:white;border:none;width:45px;height:45px;border-radius:50%;font-size:20px}
-#aiSend{background:#22c55e;color:white;border:none;padding:11px 14px;border-radius:20px;font-weight:bold}
-#enableVoice{background:#facc15;border:none;width:100%;padding:12px;font-weight:bold}
-#enableVoice.on{background:#22c55e;color:white}
-</style>
-</head>
+:root{--bg:#080d1a;--panel:#101a2d;--panel2:#14213a;--text:#edf4ff;--muted:#9aabc5;--line:#263653;--accent:#20d6a1;--accent2:#13a9e9;--shadow:0 18px 55px #0005}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#12364a 0,transparent 35%),radial-gradient(ellipse at 90% 15%,#24164b 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;line-height:1.6}body.light{--bg:#f2f6fc;--panel:#fff;--panel2:#edf3fa;--text:#17243a;--muted:#60718a;--line:#dce5f0;--shadow:0 18px 55px #23334a18;background:linear-gradient(130deg,#e6f8f3,#f4f6ff 60%,#e9f2ff)}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:21px;font-weight:900;letter-spacing:.5px}.brand span{color:var(--accent)}.links{display:flex;align-items:center;gap:20px;color:var(--muted);font-size:14px}.links a:hover{color:var(--accent)}button,.btn{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(110deg,var(--accent),var(--accent2));color:#04151a;font-weight:800;cursor:pointer;font-size:14px;transition:.2s}button:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.hero{text-align:center;padding:58px 0 30px}.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #20d6a155;background:#20d6a115;color:var(--accent);border-radius:30px;padding:6px 13px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:18px 0 12px;letter-spacing:-1.7px}.gradient{background:linear-gradient(90deg,var(--accent),#63c7ff);background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:650px;margin:0 auto 22px}.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;margin:18px auto 26px}.card{background:linear-gradient(145deg,var(--panel),color-mix(in srgb,var(--panel2) 60%,var(--panel)));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow)}.card h2,.card h3{margin:0 0 7px}.sub{color:var(--muted);font-size:14px;margin:0 0 20px}.field{margin:15px 0}.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:7px;font-weight:700}input,select{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);outline:none;font-size:15px}input:focus,select:focus{border-color:var(--accent)}.wide{width:100%}.result{margin-top:15px;padding:15px;border:1px dashed var(--line);border-radius:13px;background:var(--bg);min-height:54px;color:var(--muted);overflow-wrap:anywhere}.result strong{color:var(--accent);font-size:23px;letter-spacing:3px}.hint{font-size:12px;color:var(--muted);margin-top:7px}.chatbox{height:245px;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px;margin:14px 0}.msg{padding:10px 12px;border-radius:12px;margin:8px 0;max-width:90%;font-size:14px}.bot{background:var(--panel2);border:1px solid var(--line)}.user{background:#0b8f76;color:white;margin-left:auto}.chatrow{display:flex;gap:8px}.chatrow input{min-width:0}.section{padding:26px 0}.section-title{text-align:center;margin-bottom:22px}.section-title h2{font-size:29px;margin:0}.section-title p{color:var(--muted);margin:5px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px}.ico{font-size:25px}.feature h3{font-size:16px;margin:8px 0 4px}.feature p{font-size:13px;color:var(--muted);margin:0}.commands{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.cmd{padding:16px;border:1px solid var(--line);background:var(--panel);border-radius:14px}.cmd h3{font-size:14px;margin:0 0 8px;color:var(--accent)}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:11px;padding:4px 8px;background:var(--panel2);border:1px solid var(--line);border-radius:7px;color:var(--muted)}.steps{max-width:760px;margin:auto}.step{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}.num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#20d6a122;color:var(--accent);font-weight:900}.notice{font-size:12px;color:var(--muted);margin-top:12px}.footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:13px;margin-top:35px}.footer b{color:var(--accent)}@media(max-width:760px){.links a:not(.keep){display:none}.grid{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}.commands{grid-template-columns:1fr 1fr}.hero{padding-top:42px}.card{padding:19px}}@media(max-width:420px){.features,.commands{grid-template-columns:1fr}.brand{font-size:18px}.nav{height:64px}}
+</style></head>
 <body>
-
-<div id="annBar">📢 <span id="annText"></span></div>
-<div id="annPopup"><div id="annCard"><h2 style="color:#dc2626;margin:0">📢 Announcement</h2><p id="annPopupText" style="color:#334155;line-height:1.6"></p><button onclick="closeAnn()" style="background:#22c55e;color:white;border:none;padding:12px 25px;border-radius:10px;font-weight:bold">OK ✅</button></div></div>
-
-<div class="box">
-<img src="file_00000000b3c08211a1e7c2920a63deae.png">
-<h1>Muhammad Danish</h1>
-<p>From Multan, Pakistan<br>Dream Big • Work Hard • Be Legend</p>
-<a class="btn" href="https://wa.me/923059424633">Chat on WhatsApp</a>
-<a class="btn btnGroup" href="https://chat.whatsapp.com/Iq2z3YbyQCyBrjmQxzYPUE?s=cl&p=a&iam=2">👥 Join My WhatsApp Group</a>
-
-<!-- COMMAND SYSTEM -->
-<div class="cmdBox">
-<h3 style="color:#22c55e;margin:0">⌨️ Command System</h3>
-<p style="font-size:13px">Command likho, System jawab dega</p>
-<input id="cmdInput" class="cmdInput" placeholder="Likho: price / payment / bot / promo / help" onkeypress="if(event.key==='Enter') runCmd()">
-<button class="cmdBtn" onclick="runCmd()">▶️ Run Command</button>
-<div id="cmdOut" class="cmdOut">👋 Welcome! Command likho: <b>help</b></div>
-<p style="font-size:12px;color:#94a3b8">Try karo: help | price | payment | bot | promo | owner</p>
-</div>
-
-<div class="serviceBox">
-<p style="text-align:center;font-size:22px;font-weight:bold;color:#facc15;margin:0">🔥 Mere Packages 🔥</p>
-<div class="srv"><p class="srvTitle">🎵 TikTok Followers</p><p class="srvPrice">1K - Rs. 800 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20TikTok%201K%20Followers%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20TikTok%20Followers%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="srv"><p class="srvTitle">❤️ TikTok Likes</p><p class="srvPrice">1K - Rs. 400 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20TikTok%201K%20Likes%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20TikTok%20Likes%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="srv"><p class="srvTitle">👁️ TikTok Views</p><p class="srvPrice">10K - Rs. 300 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20TikTok%2010K%20Views%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20TikTok%20Views%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="srv"><p class="srvTitle">▶️ YouTube Subscribers</p><p class="srvPrice">1K - Rs. 1500 /-</p><a class="orderBtn" style="background:#ff0000" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20YouTube%201K%20Subscribers%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20YouTube%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="srv"><p class="srvTitle">💚 WhatsApp Members</p><p class="srvPrice">500 - Rs. 600 /-</p><a class="orderBtn" style="background:#25D366" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20WhatsApp%20Members%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20WhatsApp%20Members%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="srv"><p class="srvTitle">📸 Instagram Followers</p><p class="srvPrice">1K - Rs. 700 /-</p><a class="orderBtn" style="background:#d62976" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20Instagram%20Followers%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20Instagram%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="srv"><p class="srvTitle">🤖 MD BOT Premium</p><p class="srvPrice">Lifetime - Rs. 1000 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20MD%20BOT%20Premium%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20MD%20BOT%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-</div>
-
-<div class="promoBox">
-<p style="text-align:center;font-size:23px;font-weight:bold;color:#facc15;margin:0">💸 Paid Promotion 💸</p>
-<div class="pkg"><p style="font-weight:bold;margin:0">⭐ Basic Promo - Rs. 500 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20Basic%20Promo%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20Basic%20Promo%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="pkg" style="background:#fef08a"><p style="font-weight:bold;margin:0">🚀 Premium Promo - Rs. 1000 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20Premium%20Promo%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20Premium%20Promo%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="pkg"><p style="font-weight:bold;margin:0">👑 VIP Promo - Rs. 2000 /-</p><a class="orderBtn" href="https://wa.me/923059424633?text=Hi!%20Mujhe%20VIP%20Promo%20Chahiye">🛒 Order Now</a><a class="proofBtn" href="https://wa.me/923059424633?text=Hi!%20Maine%20VIP%20Promo%20Ki%20Payment%20Bhej%20Di%20Hai">📸 Payment Screenshot Bhejo</a></div>
-<div class="payBox"><b style="color:#facc15">💳 Payment:</b><br>🟣 JazzCash: <b>0303-6657028</b><br>🟢 Easypaisa: <b>0324-1843126</b><br>👤 Muhammad Danish<br><br>1. Payment bhejo<br>2. Screenshot bhejo<br>3. Owner Approve karega!</div>
-</div>
-<p>© 2026 Muhammad Danish | MD BOT</p>
-</div>
-
-<div id="aiBtn" onclick="toggleAI()">🤖</div>
-<div id="aiBox">
-<div id="aiHead"><div><b>Danish Voice AI</b><br><small>● Online</small></div><button id="aiClose" onclick="toggleAI()">X</button></div>
-<button id="enableVoice" onclick="enableVoice()">🔊 Awaz ON Karo</button>
-<div id="aiChat"><div class="msg botMsg">Assalam-o-Alaikum! Main Danish Voice AI hoon. Pehle Awaz ON karo, phir Mic dabao aur bolo!</div></div>
-<div id="voiceStatus" style="text-align:center;font-size:12px;color:red;background:white"></div>
-<div id="aiInputArea"><button id="micBtn" onclick="startVoice()">🎙️</button><input id="aiInput" placeholder="Bolo ya likho..." onkeypress="if(event.key==='Enter') sendAI()"><button id="aiSend" onclick="sendAI()">Send</button></div>
-</div>
-
+<header class="top"><div class="wrap nav"><a class="brand" href="#home">JAM <span>DANISH</span> MD</a><nav class="links"><a href="#pair">Pairing</a><a href="#ai">AI Assistant</a><a href="#commands">Commands</a><a href="#guide">Guide</a><button class="ghost" id="themeBtn" aria-label="Toggle theme">☀ / ☾</button></nav></div></header>
+<main class="wrap" id="home">
+<section class="hero"><span class="pill">● MULTI-DEVICE BOT • V1.0</span><h1>Your WhatsApp, <span class="gradient">Smarter.</span></h1><p>Welcome to JAM DANISH MD — your hub for WhatsApp pairing, AI assistance, automation tools and bot commands.</p><a class="btn" href="#pair">Get Started ↓</a></section>
+<section class="grid" id="pair">
+<div class="card"><h2>🔗 Generate Pairing Code</h2><p class="sub">Connect your WhatsApp account using your own configured pairing server.</p>
+<div class="field"><label for="server">Select a Server</label><select id="server"><option value="server1">Server 1</option><option value="server2">Server 2</option><option value="server3">Server 3</option></select></div>
+<div class="field"><label for="phone">WhatsApp Number</label><input id="phone" inputmode="numeric" placeholder="923001234567" maxlength="15"><div class="hint">Enter country code and number. Do not add + or spaces.</div></div>
+<button class="wide" id="pairBtn">Generate Pair Code</button><div class="result" id="pairResult" aria-live="polite">Your pairing code will appear here.</div><div class="notice">Pairing API is not connected yet. Add your own secure backend endpoint in the JavaScript settings before using this feature.</div></div>
+<div class="card" id="ai"><h2>🤖 JAM DANISH AI Assistant</h2><p class="sub">Ask about bot commands, setup help or automation.</p><div class="chatbox" id="chat"><div class="msg bot">Salam! Main JAM DANISH MD Assistant hoon. Aap bot setup aur commands ke bare mein sawal kar sakte hain.</div></div><div class="chatrow"><input id="question" placeholder="Yahan apna sawal likhein..."><button id="sendBtn">Send</button></div><div class="hint">Demo chat is local. Connect your own AI API for real AI responses.</div></div>
+</section>
+<section class="section"><div class="section-title"><h2>Power Features</h2><p>Tools to make your WhatsApp experience easier.</p></div><div class="features"><article class="feature"><div class="ico">⚡</div><h3>Fast Pairing</h3><p>Connect through your own configured multi-device pairing service.</p></article><article class="feature"><div class="ico">🧠</div><h3>AI Assistant</h3><p>Connect an AI provider to answer questions and help users.</p></article><article class="feature"><div class="ico">🔐</div><h3>Secure Setup</h3><p>Keep API keys and session credentials on your backend, never in public HTML.</p></article><article class="feature"><div class="ico">🧩</div><h3>Custom Commands</h3><p>Organize useful bot commands in clear categories.</p></article><article class="feature"><div class="ico">📱</div><h3>Mobile Friendly</h3><p>Responsive layout for phones, tablets and desktop screens.</p></article><article class="feature"><div class="ico">🌙</div><h3>Theme Switch</h3><p>Switch between dark and light themes with one tap.</p></article></div></section>
+<section class="section" id="commands"><div class="section-title"><h2>Bot Commands Hub</h2><p>Example command categories — customize these for your bot.</p></div><div class="commands"><div class="cmd"><h3>🌙 Islamic</h3><div class="tags"><span class="tag">dua</span><span class="tag">quran</span><span class="tag">hadith</span><span class="tag">naat</span></div></div><div class="cmd"><h3>🤖 AI Engines</h3><div class="tags"><span class="tag">chatgpt</span><span class="tag">gemini</span><span class="tag">deepseek</span><span class="tag">claude</span></div></div><div class="cmd"><h3>🛠 Main Commands</h3><div class="tags"><span class="tag">alive</span><span class="tag">menu</span><span class="tag">ping</span><span class="tag">help</span></div></div><div class="cmd"><h3>⬇ Downloader</h3><div class="tags"><span class="tag">video</span><span class="tag">song</span><span class="tag">tiktok</span><span class="tag">instagram</span></div></div><div class="cmd"><h3>👥 Group Control</h3><div class="tags"><span class="tag">welcome</span><span class="tag">mute</span><span class="tag">tagall</span><span class="tag">poll</span></div></div><div class="cmd"><h3>⚙ Bot Settings</h3><div class="tags"><span class="tag">antilink</span><span class="tag">autoread</span><span class="tag">mode</span><span class="tag">prefix</span></div></div><div class="cmd"><h3>🔧 Utilities</h3><div class="tags"><span class="tag">qr</span><span class="tag">sticker</span><span class="tag">weather</span><span class="tag">define</span></div></div><div class="cmd"><h3>🎨 Logo & Text</h3><div class="tags"><span class="tag">neon</span><span class="tag">3d</span><span class="tag">glitch</span><span class="tag">fancy</span></div></div></div></section>
+<section class="section" id="guide"><div class="section-title"><h2>How to Link WhatsApp</h2><p>Follow these steps after your pairing API is configured.</p></div><div class="card steps"><div class="step"><span class="num">1</span><div>Open WhatsApp on your phone.</div></div><div class="step"><span class="num">2</span><div>Open Settings or the three-dot menu.</div></div><div class="step"><span class="num">3</span><div>Choose <b>Linked Devices</b>, then tap <b>Link a Device</b>.</div></div><div class="step"><span class="num">4</span><div>Select <b>Link with phone number instead</b> and follow the instructions shown by WhatsApp.</div></div><p class="notice">Never share your pairing code with anyone. Only connect accounts you own or are authorized to manage.</p></div></section>
+</main><footer class="footer"><div class="wrap"><b>JAM DANISH MD</b><br>WhatsApp Tools • AI Assistant • Bot Commands<br>© <span id="year"></span> JAM DANISH MD. All rights reserved.</div></footer>
 <script>
-// ANNOUNCEMENT
-let ann=localStorage.getItem('danish_ann');
-if(ann){ document.getElementById('annBar').style.display='block'; document.getElementById('annText').innerText=ann; document.getElementById('annPopupText').innerText=ann; if(sessionStorage.getItem('ann_seen')!==ann){ document.getElementById('annPopup').style.display='flex'; } }
-function closeAnn(){ document.getElementById('annPopup').style.display='none'; sessionStorage.setItem('ann_seen', localStorage.getItem('danish_ann')); }
-
-// COMMAND SYSTEM
-function runCmd(){
-let inp=document.getElementById('cmdInput');
-let c=inp.value.toLowerCase().trim();
-let out=document.getElementById('cmdOut');
-if(!c){ out.innerHTML='⚠️ Pehle command likho, jaise: help'; return; }
-if(c==='help' || c==='menu' || c==='commands'){
-out.innerHTML='📋 <b>COMMANDS LIST:</b><br>• price - Saare Packages<br>• payment - Payment Number<br>• bot - MD BOT Info<br>• promo - Promotion Price<br>• tiktok - TikTok Price<br>• youtube - YouTube Price<br>• owner - Owner Info<br>• order - Order Kaise Karein';
-}else if(c.includes('price') || c==='rate'){
-out.innerHTML='🔥 <b>PRICE LIST:</b><br>🎵 TikTok Followers 1K = 800<br>❤️ TikTok Likes 1K = 400<br>👁️ TikTok Views 10K = 300<br>▶️ YouTube Subs 1K = 1500<br>💚 WhatsApp Members 500 = 600<br>📸 Insta 1K = 700<br>🤖 MD BOT = 1000<br>💸 Promo = 500 / 1000 / 2000';
-}else if(c.includes('payment') || c.includes('paisa') || c.includes('jazz') || c.includes(' easypaisa')){
-out.innerHTML='💳 <b>PAYMENT:</b><br>🟣 JazzCash: 0303-6657028<br>🟢 Easypaisa: 0324-1843126<br>👤 Muhammad Danish<br>Payment bhej kar Screenshot bhejo!';
-}else if(c.includes('bot')){
-out.innerHTML='🤖 <b>MD BOT:</b><br>Muhammad Danish ka Official Bot hai.<br>Auto Reply, Games, Sticker Maker, Song Download.<br>Premium Lifetime = Rs. 1000 /-';
-}else if(c.includes('promo')){
-out.innerHTML='💸 <b>PROMOTION:</b><br>⭐ Basic = 500<br>🚀 Premium = 1000<br>👑 VIP = 2000';
-}else if(c.includes('tiktok')){
-out.innerHTML='🎵 <b>TIKTOK:</b><br>Followers 1K = 800<br>Likes 1K = 400<br>Views 10K = 300';
-}else if(c.includes('youtube')){
-out.innerHTML='▶️ <b>YOUTUBE:</b><br>Subs 1K = 1500<br>Views 1K = 500';
-}else if(c.includes('owner') || c.includes('danish')){
-out.innerHTML='👑 <b>OWNER:</b><br>Muhammad Danish, Multan se.<br>WhatsApp: 0305-9424633<br>Dream Big • Work Hard • Be Legend';
-}else if(c.includes('order')){
-out.innerHTML='🛒 <b>ORDER:</b><br>1. Payment bhejo<br>2. Screenshot bhejo<br>3. Owner Approve karega, Order Start!';
-}else{
-out.innerHTML='❌ Command nahi mili: "'+c+'"<br>Likho: <b>help</b> - Saari Commands dekhne ke liye';
-}
-inp.value='';
-}
-
-// VOICE AI
-let voiceOn=false, myVoice=null;
-function loadVoices(){ let vs=window.speechSynthesis.getVoices(); if(vs.length>0){ myVoice=vs.find(v=>v.lang==='ur-PK')||vs.find(v=>v.lang==='hi-IN')||vs[0]; } }
-loadVoices(); if(window.speechSynthesis) window.speechSynthesis.onvoiceschanged=loadVoices;
-function enableVoice(){ voiceOn=true; let b=document.getElementById('enableVoice'); b.innerText='✅ Awaz ON Hai'; b.classList.add('on'); speak('Awaz on ho gayi hai. Ab tum jo bologe, main uska jawab awaz me dunga.'); }
-function toggleAI(){ let b=document.getElementById('aiBox'); b.style.display=b.style.display=='block'?'none':'block'; }
-function speak(t){ if(!voiceOn) return; let c=t.replace(/<[^>]*>/g,' '); try{window.speechSynthesis.cancel();}catch(e){} let u=new SpeechSynthesisUtterance(c); u.lang='ur-PK'; if(myVoice) u.voice=myVoice; window.speechSynthesis.speak(u); }
-function sendAI(){ let inp=document.getElementById('aiInput'); let text=inp.value.trim(); if(!text) return; let chat=document.getElementById('aiChat'); chat.innerHTML+='<div class="msg userMsg">'+text+'</div>'; inp.value=''; let q=text.toLowerCase(); let r='',v='';
-if(q.includes('salam')||q.includes('hi')){ r='Walaikum Salam! Kaise ho?'; v='Walaikum Salam! Kaise ho? Batao kya chahiye?'; }
-else if(q.includes('tiktok')&&q.includes('follower')){ r='🎵 TikTok Followers 1K = Rs. 800'; v='TikTok Followers, Ek Hazar Followers, Sirf Aath Sau Rupay me.'; }
-else if(q.includes('like')){ r='❤️ TikTok Likes 1K = Rs. 400'; v='TikTok Likes, Ek Hazar Likes, Sirf Chaar Sau Rupay me.'; }
-else if(q.includes('view')){ r='👁️ TikTok 10K Views = Rs. 300'; v='TikTok Das Hazar Views Sirf Teen Sau Rupay me.'; }
-else if(q.includes('youtube')||q.includes('subs')){ r='▶️ YouTube 1K Subs = Rs. 1500'; v='YouTube Ek Hazar Subscribers, Sirf Pandrah Sau Rupay me.'; }
-else if(q.includes('payment')||q.includes('jazz')||q.includes(' easypaisa')){ r='💳 JazzCash: 0303-6657028<br> Easypaisa: 0324-1843126'; v='Payment ke liye, JazzCash number Zero Teen Zero Teen, Chhe Chhe Paanch Saat Zero Do Aath. Easypaisa number Zero Teen Do Chaar, Ek Aath Chaar Teen Ek Do Chhe.'; }
-else if(q.includes('promo')){ r='💸 Promotion: Basic 500, Premium 1000, VIP 2000'; v='Paid Promotion, Basic Paanch Sau, Premium Ek Hazar, VIP Do Hazar Rupay me.'; }
-else if(q.includes('bot')){ r='🤖 MD BOT Premium = Rs. 1000'; v='MD BOT, Muhammad Danish ka Official Bot hai. Premium Sirf Ek Hazar Rupay me.'; }
-else{ r='Bolo jaise "TikTok followers price" ya "Payment kahan bhejni hai"'; v='Bolo jaise TikTok followers price, ya Payment kahan bhejni hai.'; }
-chat.innerHTML+='<div class="msg botMsg">'+r+'</div>'; chat.scrollTop=chat.scrollHeight; speak(v); }
-function startVoice(){ let st=document.getElementById('voiceStatus'); if(!voiceOn){ st.innerText='⚠️ Pehle 🔊 Awaz ON Karo!'; return; } if(!('webkitSpeechRecognition' in window)&&!('SpeechRecognition' in window)){ alert('Chrome me kholo'); return; } let Rec=window.SpeechRecognition||window.webkitSpeechRecognition; let rec=new Rec(); rec.lang='ur-PK'; st.innerText='🎙️ Sun raha hoon... Bolo...'; try{rec.start();}catch(e){} rec.onresult=function(e){ let s=e.results[0][0].transcript; document.getElementById('aiInput').value=s; st.innerText='Tumne bola: '+s; sendAI(); }; }
-</script>
-</body>
-</html>
+// Add your own backend URLs here. Never put private API keys in this public file.
+const PAIR_API_URL = ""; // Example: https://your-backend.example.com/api/code
+const AI_API_URL = "";   // Example: https://your-backend.example.com/api/ai-chat
+const $ = id => document.getElementById(id);
+$('year').textContent = new Date().getFullYear();
+$('themeBtn').addEventListener('click',()=>document.body.classList.toggle('light'));
+$('pairBtn').addEventListener('click',async()=>{
+ const number=$('phone').value.replace(/\D/g,''); const server=$('server').value; const out=$('pairResult');
+ if(!/^\d{10,15}$/.test(number)){out.textContent='Please enter a valid number with country code (10–15 digits).';return;}
+ if(!PAIR_API_URL){out.textContent='Pairing backend is not configured. Add your backend URL to PAIR_API_URL in this file.';return;}
+ out.textContent='Connecting to your server...';
+ try{const r=await fetch(`${PAIR_API_URL}?server=${encodeURIComponent(server)}&number=${encodeURIComponent(number)}`);const data=await r.json();if(!r.ok)throw new Error(data.message||'Request failed');out.innerHTML='Your pairing code:<br><strong></strong>';out.querySelector('strong').textContent=data.code||data.pairingCode||'No code returned';}
+ catch(e){out.textContent='Could not generate code: '+e.message;}
+});
+function addMessage(text,cls){const d=document.createElement('div');d.className='msg '+cls;d.textContent=text;$('chat').appendChild(d);$('chat').scrollTop=$('chat').scrollHeight;}
+async function sendQuestion(){const q=$('question').value.trim();if(!q)return;$('question').value='';addMessage(q,'user');if(!AI_API_URL){addMessage('AI API abhi connect nahi hai. Real AI replies ke liye apna backend URL AI_API_URL mein add karein.','bot');return;}try{const r=await fetch(AI_API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q})});const data=await r.json();if(!r.ok)throw new Error(data.message||'Request failed');addMessage(data.reply||data.response||'No response received.','bot');}catch(e){addMessage('Error: '+e.message,'bot');}}
+$('sendBtn').addEventListener('click',sendQuestion);$('question').addEventListener('keydown',e=>{if(e.key==='Enter')sendQuestion()});
+</script></body></html>
